@@ -1,0 +1,14 @@
+# Cursor Project Rules
+
+## Tech Stack
+- Node.js
+- JavaScript
+- React
+- Git
+
+## Development Guidelines
+- Use Conventional Commits.
+- Write clean and maintainable code.
+- Explain major changes before applying them.
+- Keep components modular.
+- Follow best practices.
