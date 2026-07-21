@@ -1,0 +1,14 @@
+# Cursor Project Rules
+
+## Tech Stack
+- Node.js
+- JavaScript
+- Git
+
+## Coding Conventions
+- Use Conventional Commits for all commits.
+- Write clean, modular, and readable code.
+- Prefer modern JavaScript (ES6+).
+- Add comments only when they improve clarity.
+- Explain significant code changes before applying them.
+- Keep functions focused and concise.
