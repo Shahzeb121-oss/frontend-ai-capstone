@@ -1,151 +1,66 @@
 # Frontend AI Engineering Capstone
 
-Welcome to my **Frontend AI Engineering Capstone Repository**. This repository documents my learning journey throughout the Frontend AI Engineering track, where I build modern web applications using AI-assisted development tools and best software engineering practices.
+> A practical learning repository documenting my progress through the Frontend AI Engineering track, including AI-assisted development, frontend engineering, testing, Git workflows, and software engineering practices.
 
 ---
 
-## 📌 About
+## About
 
-This repository was created as part of the **Frontend AI Engineering** program.
+This repository contains my work throughout the **Frontend AI Engineering** program.
 
-The primary objective is to develop professional frontend applications while effectively integrating AI tools into the software development workflow.
+The goal of this capstone is to develop practical frontend engineering skills while learning how to use AI coding assistants effectively as part of a real software development workflow.
 
----
+The focus is not only on generating code with AI, but on learning how to:
 
-## 🎯 Goals
+- Understand requirements
+- Explore an existing codebase
+- Plan implementations
+- Write precise technical prompts
+- Review AI-generated code
+- Test implementations
+- Verify builds and linting
+- Identify and fix AI-generated mistakes
+- Use Git professionally
+- Document engineering decisions
+- Continuously improve development workflows
 
-* Learn AI-assisted software development
-* Build modern frontend applications
-* Follow industry-standard Git workflows
-* Write clean, maintainable, and documented code
-* Practice Conventional Commits
-* Develop production-ready projects
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-* JavaScript
-* TypeScript
-
-### Frontend
-
-* React
-* Vite
-* HTML5
-* CSS3
-* Tailwind CSS
-
-### Development Tools
-
-* Node.js (LTS)
-* Git
-* GitHub
-* Cursor IDE / Claude Code
-
-### AI Tools
-
-* Claude Code
-* Cursor AI
+This README will be updated as I progress through the remaining weeks and assignments.
 
 ---
 
-## 📂 Repository Structure
+## Current Progress
 
-```
-frontend-ai-capstone/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-├── CLAUDE.md
-└── src/
-```
+| Stage | Status |
+|---|---|
+| Week 1 — Foundations | ✅ Completed |
+| Week 2 — Foundations | 🔄 In Progress |
+| FE-03 — AI-Assisted Workflow Drill | ✅ Completed |
+| Remaining assignments | ⏳ Upcoming |
+| Final Capstone | ⏳ Upcoming |
 
 ---
 
-## 🚀 Getting Started
+## Learning Journey
 
-### Clone the repository
+### Week 1 — Foundations
 
-```bash
-git clone https://github.com/YOUR_USERNAME/frontend-ai-capstone.git
-```
+Completed the initial Frontend AI Engineering foundation work, including project setup, repository configuration, development workflow, and engineering practices.
 
-### Navigate into the project
-
-```bash
-cd frontend-ai-capstone
-```
-
-### Install dependencies
-
-```bash
-npm install
-```
-
-### Start the development server
-
-```bash
-npm run dev
-```
+The work from Week 1 establishes the foundation for the remaining capstone assignments.
 
 ---
 
-## 📝 Development Workflow
+### Week 2 — Foundations
 
-This project follows:
+#### FE-03 — AI-Assisted Workflow Drill
 
-* Conventional Commits
-* AI-assisted development
-* Clean Code principles
-* Git version control
-* Component-based architecture
+For FE-03, I selected a **settings form with validation** as a small capstone-relevant feature.
 
----
+The feature was intentionally built twice to compare two AI-assisted development approaches.
 
-## 📖 Conventional Commit Examples
+#### Round 1 — Vague Prompt
+
+Branch:
 
 ```text
-feat: initialize frontend project
-
-docs: add project README
-
-chore: configure CLAUDE.md
-```
-
----
-
-## 📚 Learning Objectives
-
-During this capstone, I will learn to:
-
-* Work efficiently with AI coding assistants
-* Build responsive user interfaces
-* Write reusable React components
-* Manage Git repositories professionally
-* Collaborate using industry-standard workflows
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Muhammad Shahzaib**
-
-BS Artificial Intelligence
-
-Frontend AI Engineering Student
-
-GitHub: https://github.com/Shahzeb121-oss
-
----
-
-> This repository represents my progress throughout the Frontend AI Engineering program and will be updated as I complete new assignments and projects.
+feature/settings-vague
